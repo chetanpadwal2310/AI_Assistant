@@ -1,0 +1,23 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Database files
+database/
+*.sqlite
+*.db
+
+# Vector database
+chroma_db/
+
+# Uploaded PDFs
+data/uploads/
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,14 @@
+
+fastapi
+uvicorn
+streamlit
+openai
+python-dotenv
+langchain
+langchain-openai
+langchain-community
+langgraph
+chromadb
+pypdf
+sqlalchemy
+langchain_chroma
