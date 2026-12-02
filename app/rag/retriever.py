@@ -1,6 +1,6 @@
 from app.rag.vector_store import get_vector_store
 
-def retrieve_documents(query, top_k=3):
+def retrieve_documents(query, top_k=6):
     
     if not query.strip():
         return []

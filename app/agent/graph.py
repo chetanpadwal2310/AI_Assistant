@@ -29,7 +29,7 @@ llm = ChatOpenAI(
     model=LLM_MODEL,
     api_key=OPENAI_API_KEY,
     temperature=0,
-    base_url="https://api.aicredits.in/v1"
+    base_url="https://aicredits.in/v1"
 )
 
 #2. Bind tools to the LLM

@@ -9,7 +9,7 @@ from app.config import (
 embeddings = OpenAIEmbeddings(
     model=EMBEDDING_MODEL,
     api_key=OPENAI_API_KEY1,
-    base_url="https://api.aicredits.in/v1"
+    base_url="https://aicredits.in/v1"
 )
 
 def get_embedding_model():
