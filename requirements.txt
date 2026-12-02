@@ -12,3 +12,4 @@ chromadb
 pypdf
 sqlalchemy
 langchain_chroma
+langgraph-checkpoint-sqlite
