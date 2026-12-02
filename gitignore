@@ -1,0 +1,28 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local databases and generated data
+database/
+*.sqlite
+*.sqlite3
+*.db
+chroma_db/
+data/uploads/
+data/chroma_db/
+data/vector_store/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
